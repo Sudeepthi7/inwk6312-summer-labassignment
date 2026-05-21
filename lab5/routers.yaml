@@ -1,0 +1,49 @@
+routers:
+
+  R1:
+    management_ip: 192.168.1.101
+
+    interfaces:
+      GigabitEthernet2:
+        ip: 10.0.12.1
+        netmask: 255.255.255.0
+
+      GigabitEthernet3:
+        ip: 10.0.13.1
+        netmask: 255.255.255.0
+
+  R2:
+    management_ip: 192.168.1.102
+
+    interfaces:
+      GigabitEthernet2:
+        ip: 10.0.22.1
+        netmask: 255.255.255.0
+
+      GigabitEthernet3:
+        ip: 10.0.23.1
+        netmask: 255.255.255.0
+
+  R3:
+    management_ip: 192.168.1.103
+
+    interfaces:
+      GigabitEthernet2:
+        ip: 10.0.32.1
+        netmask: 255.255.255.0
+
+      GigabitEthernet3:
+        ip: 10.0.33.1
+        netmask: 255.255.255.0
+
+  R4:
+    management_ip: 192.168.1.104
+
+    interfaces:
+      GigabitEthernet2:
+        ip: 10.0.42.1
+        netmask: 255.255.255.0
+
+      GigabitEthernet3:
+        ip: 10.0.43.1
+        netmask: 255.255.255.0
